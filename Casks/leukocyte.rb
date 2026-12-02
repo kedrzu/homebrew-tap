@@ -1,8 +1,8 @@
 # Rendered by scripts/cask.sh into kedrzu/homebrew-tap's Casks/leukocyte.rb; edit the template, not
 # the tap.
 cask "leukocyte" do
-  version "0.4.0"
-  sha256 "950e2374808b3534734f9345d2e79ada27a7e8d8dc1bb7c53500beb417e1518b"
+  version "0.4.1"
+  sha256 "ef6cb2b4b80354b782f1e4b02820ad75158d5bd9400db2f938d8786b256f3cb4"
 
   url "https://github.com/kedrzu/leukocyte/releases/download/v#{version}/Leukocyte-#{version}.zip"
   name "leukocyte"
