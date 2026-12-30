@@ -1,8 +1,8 @@
 # Rendered by scripts/cask.sh into kedrzu/homebrew-tap's Casks/elapse.rb; edit the template, not
 # the tap.
 cask "elapse" do
-  version "0.1.0"
-  sha256 "40b3138f397713e5024d3ec90b958a9fe632e9ecba5bf617ec5881df94de31fd"
+  version "0.2.0"
+  sha256 "74a440c6a3daa0792e55d57ea3f85e875f2ac91dc4edc096a92524fa11d7980c"
 
   url "https://github.com/kedrzu/elapse/releases/download/v#{version}/Elapse-#{version}.zip"
   name "Elapse"
